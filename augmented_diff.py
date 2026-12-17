@@ -446,6 +446,10 @@ with osmx.Transaction(env) as txn:
                     a[1][0].tag, a[1][0].get("id")
                 )
             )
+            # Regional extracts (e.g. Geofabrik) can reference nodes that were never
+            # published in the extract; an action without full geometry can't be
+            # finalized, so drop it instead of crashing.
+            continue
 
         _finalize(a)
 
@@ -506,8 +510,12 @@ with osmx.Transaction(env) as txn:
         new = ET.SubElement(a, "new")
         new_elem = copy.deepcopy(way_element)
         new.append(new_elem)
-        augment(old, False)
-        augment(new, True)
+        try:
+            augment(old, False)
+            augment(new, True)
+        except (TypeError, AttributeError):
+            eprint("Affected way {0} is incomplete in db".format(w))
+            continue
         _finalize(a)
 
     # ----- Skipping relations part BM -----

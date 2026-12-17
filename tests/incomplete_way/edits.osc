@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6">
+  <modify>
+    <node id="2" version="2" lat="50.2" lon="4.2" changeset="2" timestamp="2026-02-01T00:00:00Z" uid="2" user="a"/>
+    <way id="10" version="2" changeset="2" timestamp="2026-02-01T00:00:00Z" uid="2" user="a"><nd ref="1"/><nd ref="99"/><tag k="natural" v="bare_rock"/><tag k="name" v="x"/></way>
+  </modify>
+</osmChange>

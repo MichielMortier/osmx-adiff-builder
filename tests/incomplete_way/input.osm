@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6">
+  <node id="1" version="1" lat="50.0" lon="4.0" changeset="1" timestamp="2026-01-01T00:00:00Z" uid="1" user="u"/>
+  <node id="2" version="1" lat="50.1" lon="4.1" changeset="1" timestamp="2026-01-01T00:00:00Z" uid="1" user="u"/>
+  <way id="10" version="1" changeset="1" timestamp="2026-01-01T00:00:00Z" uid="1" user="u"><nd ref="1"/><nd ref="99"/><tag k="natural" v="bare_rock"/></way>
+  <way id="11" version="1" changeset="1" timestamp="2026-01-01T00:00:00Z" uid="1" user="u"><nd ref="1"/><nd ref="2"/><tag k="highway" v="residential"/></way>
+  <way id="12" version="1" changeset="1" timestamp="2026-01-01T00:00:00Z" uid="1" user="u"><nd ref="2"/><nd ref="98"/><tag k="highway" v="track"/></way>
+</osm>
